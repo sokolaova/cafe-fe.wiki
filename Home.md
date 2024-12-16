@@ -24,3 +24,4 @@
 ![диаграма](https://github.com/user-attachments/assets/56936658-d498-493e-a6eb-546e8877cd0f)
 
 ## 5. Спецификация
+[спецификация.docx](https://github.com/user-attachments/files/18157418/default.docx)
