@@ -18,10 +18,10 @@
 4. Обслуживаемость системы, включая возможность быстрого выявления и устранения неисправностей. 
 
 ## 3. ТЗ
-[Техническое задание.docx](https://github.com/user-attachments/files/18150648/default.docx)
+[Техническое задание.docx](https://github.com/user-attachments/files/18165895/default.docx)
 
 ## 4. Диаграмма вариантов использования
-![диаграма](https://github.com/user-attachments/assets/56936658-d498-493e-a6eb-546e8877cd0f)
+![диаграма](https://github.com/user-attachments/assets/74083cef-ba4c-4296-b698-c95dbaa8d630)
 
 ## 5. Спецификация
-[спецификация.docx](https://github.com/user-attachments/files/18157418/default.docx)
+[Спецификация.docx](https://github.com/user-attachments/files/18165910/default.docx)
