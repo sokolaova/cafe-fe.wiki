@@ -25,3 +25,6 @@
 
 ## 5. Спецификация
 [Спецификация.docx](https://github.com/user-attachments/files/18165910/default.docx)
+
+## 6. Макеты
+![image_2024-12-18_15-03-11](https://github.com/user-attachments/assets/afca2453-50d5-47b3-88ff-e42c0d62065d)
