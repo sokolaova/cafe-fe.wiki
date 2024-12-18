@@ -28,5 +28,7 @@
 
 ## 6. Макеты
 ![image_2024-12-18_15-03-11](https://github.com/user-attachments/assets/afca2453-50d5-47b3-88ff-e42c0d62065d)
+
 ![image_2024-12-18_15-14-20](https://github.com/user-attachments/assets/858d637b-5cfe-4d2c-9ec3-633dfa4d7a4a)
+
 ![image_2024-12-18_15-17-42](https://github.com/user-attachments/assets/fbbe6819-ff86-4a81-9654-41c064c6ee76)
