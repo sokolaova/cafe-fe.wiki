@@ -32,3 +32,8 @@
 ![image_2024-12-18_15-14-20](https://github.com/user-attachments/assets/858d637b-5cfe-4d2c-9ec3-633dfa4d7a4a)
 
 ![image_2024-12-18_15-17-42](https://github.com/user-attachments/assets/fbbe6819-ff86-4a81-9654-41c064c6ee76)
+
+![image_2024-12-19_20-28-39](https://github.com/user-attachments/assets/6122a477-07ce-4157-b2d8-fc13d881267c)
+
+![image_2024-12-19_20-19-57](https://github.com/user-attachments/assets/56fce4ea-afb8-4072-a038-639c044a1641)
+
