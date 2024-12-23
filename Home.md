@@ -24,7 +24,7 @@
 ![диаграма](https://github.com/user-attachments/assets/74083cef-ba4c-4296-b698-c95dbaa8d630)
 
 ## 5. Спецификация
-[Спецификация.docx](https://github.com/user-attachments/files/18165910/default.docx)
+[спецификация.docx](https://github.com/user-attachments/files/18227761/default.docx)
 
 ## 6. Макеты
 ![главная](https://github.com/user-attachments/assets/31d5f395-71cc-4f39-a99e-ee2c34202d29)
