@@ -21,7 +21,7 @@
 [Техническое задание.docx](https://github.com/user-attachments/files/18165895/default.docx)
 
 ## 4. Диаграмма вариантов использования
-![диаграма](https://github.com/user-attachments/assets/74083cef-ba4c-4296-b698-c95dbaa8d630)
+![диаграма без админа](https://github.com/user-attachments/assets/9beb3bc0-c5d6-4d12-ba19-926395ec95fa)
 
 ## 5. Спецификация
 [спецификация.docx](https://github.com/user-attachments/files/18227761/default.docx)
