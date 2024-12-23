@@ -27,11 +27,7 @@
 [Спецификация.docx](https://github.com/user-attachments/files/18165910/default.docx)
 
 ## 6. Макеты
-![image_2024-12-18_15-03-11](https://github.com/user-attachments/assets/afca2453-50d5-47b3-88ff-e42c0d62065d)
-
-![image_2024-12-18_15-14-20](https://github.com/user-attachments/assets/858d637b-5cfe-4d2c-9ec3-633dfa4d7a4a)
-
-![image_2024-12-18_15-17-42](https://github.com/user-attachments/assets/fbbe6819-ff86-4a81-9654-41c064c6ee76)
+![главная](https://github.com/user-attachments/assets/31d5f395-71cc-4f39-a99e-ee2c34202d29)
 
 ![image_2024-12-19_20-28-39](https://github.com/user-attachments/assets/6122a477-07ce-4157-b2d8-fc13d881267c)
 
