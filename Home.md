@@ -21,13 +21,13 @@
 4. Обслуживаемость системы, включая возможность быстрого выявления и устранения неисправностей. 
 
 ## 3. ТЗ
-[Техническое задание.docx](https://github.com/user-attachments/files/18165895/default.docx)
+[Техническое задание.docx](https://github.com/user-attachments/files/18230679/default.docx)
 
 ## 4. Диаграмма вариантов использования
 ![диаграмма без админа](https://github.com/user-attachments/assets/bd19118e-cb95-4f3d-9528-d9838d27f13c)
 
 ## 5. Спецификация
-[спецификация.docx](https://github.com/user-attachments/files/18227761/default.docx)
+[Спецификация.docx](https://github.com/user-attachments/files/18230682/default.docx)
 
 ## 6. Макеты
 ![главная](https://github.com/user-attachments/assets/31d5f395-71cc-4f39-a99e-ee2c34202d29)
