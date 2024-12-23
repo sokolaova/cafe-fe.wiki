@@ -38,3 +38,7 @@
 
 ## 7. Код
 https://github.com/sokolaova/cafe3
+
+## 8. Тестирование
+[тестирование.docx](https://github.com/user-attachments/files/18231037/default.docx)
+
