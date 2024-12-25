@@ -30,17 +30,27 @@
 [Спецификация.docx](https://github.com/user-attachments/files/18230682/default.docx)
 
 ## 6. Макеты
-![главная](https://github.com/user-attachments/assets/31d5f395-71cc-4f39-a99e-ee2c34202d29)
+6.1. Окно авторизации
+![Screenshot_20241225_055649_com example cafe3](https://github.com/user-attachments/assets/77f8e534-ad35-44cf-a370-0c2b32809922)
 
-![image_2024-12-19_20-28-39](https://github.com/user-attachments/assets/6122a477-07ce-4157-b2d8-fc13d881267c)
+6.2. Окно Регистрации
+![Screenshot_20241225_055822_com example cafe3](https://github.com/user-attachments/assets/3556a2f6-edc9-4fbf-910f-35ccf76f838d)
 
-![image_2024-12-19_20-19-57](https://github.com/user-attachments/assets/56fce4ea-afb8-4072-a038-639c044a1641)
+6.3. Окно "Главная"
+![Screenshot_20241225_055415_com example cafe3](https://github.com/user-attachments/assets/fa9e346d-d958-402d-a8c4-869d4a14cb1b)
+
+6.4. Окно "Избранное"
+![Screenshot_20241225_055420_com example cafe3](https://github.com/user-attachments/assets/dafcbe66-48a9-4f8f-aa6b-0ecb87ca8134)
+
+6.5. Окно "Корзина"
+![Screenshot_20241225_055609_com example cafe3](https://github.com/user-attachments/assets/a34d93ad-da4e-46d1-9861-95c8d14f4616)
+
 
 ## 7. Код
 https://github.com/sokolaova/cafe3
 
 ## 8. Тестирование
-[тестирование.docx](https://github.com/user-attachments/files/18231037/default.docx)
+[Тестирование.docx](https://github.com/user-attachments/files/18245113/default.docx)
 
 ## 9. Руководство пользователя
 [Руководство пользователя.docx](https://github.com/user-attachments/files/18239037/default.docx)
