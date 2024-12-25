@@ -53,4 +53,5 @@ https://github.com/sokolaova/cafe3
 [Тестирование.docx](https://github.com/user-attachments/files/18245113/default.docx)
 
 ## 9. Руководство пользователя
-[Руководство пользователя.docx](https://github.com/user-attachments/files/18239037/default.docx)
+[Руководство пользователя.docx](https://github.com/user-attachments/files/18245792/default.docx)
+
